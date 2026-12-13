@@ -1,4 +1,4 @@
-# Data Science Capstone Project: Climate Risk, Health and Financial Stress Prediction
+# Health and Financial Stress Prediction
 
 **Course:** Data Science
 
