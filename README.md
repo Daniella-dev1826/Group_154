@@ -114,4 +114,3 @@ These findings point to **trend features** (recent behaviour compared with earli
 
 - Scores come from cross-validation on the training data, not from the hidden test labels.
 - Test customers also appear in the training data, so a model that uses customer history would not carry over to entirely new customers.
-- Only logistic regression was used; boosted tree models may capture more complex patterns.
